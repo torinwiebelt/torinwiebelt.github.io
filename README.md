@@ -1,2 +1,2 @@
 # torinwiebelt.github.io
-Personal website, portfolio, and technical blog
+Personal website, portfolio, and technical blog.
