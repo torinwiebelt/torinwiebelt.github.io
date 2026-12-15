@@ -1,0 +1,52 @@
+---
+import { site } from '../data/site';
+import '../styles/global.css';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const { title, description = site.description } = Astro.props;
+const pageTitle = title ? `${title} | ${site.name}` : site.name;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const navigation = [
+  { href: '/', label: 'Posts' },
+  { href: '/about/', label: 'About' },
+];
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta name="generator" content={Astro.generator} />
+    <link rel="icon" type="image/svg+xml" href="/monogram.svg" />
+    <link rel="canonical" href={canonical} />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonical} />
+    <title>{pageTitle}</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="shell">
+      <header class="site-header">
+        <a class="wordmark" href="/" aria-label={`${site.name}, home`}>Torin Wiebelt</a>
+        <nav aria-label="Main navigation">
+          {navigation.map(({ href, label }) => (
+            <a href={href} aria-current={(href === '/' ? (Astro.url.pathname === '/' || Astro.url.pathname.startsWith('/posts/')) : Astro.url.pathname.startsWith(href)) ? 'page' : undefined}>{label}</a>
+          ))}
+        </nav>
+      </header>
+      <main id="main" tabindex="-1"><slot /></main>
+      <footer class="site-footer">
+        <p>© {new Date().getFullYear()} {site.name}</p>
+        <nav aria-label="Social links">{site.social.map(link => <a href={link.url} rel="me">{link.label}</a>)}</nav>
+      </footer>
+    </div>
+  </body>
+</html>
