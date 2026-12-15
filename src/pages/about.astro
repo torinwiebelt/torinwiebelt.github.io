@@ -8,13 +8,73 @@ import { projects, site } from '../data/site';
     <div class="hero-copy">
       <p class="eyebrow">C++ / Rendering / Engines</p>
       <h1 id="intro-title">Torin Wiebelt</h1>
-      <p class="lede">Senior software engineer.<br />9+ years building in the industry.</p>
+      <p class="lede">Senior software engineer.<br />9+ years in the industry.</p>
       <p class="hero-description">My focus is C++, rendering, and engine development. This is where I share my projects and technical notes.</p>
       <ul class="social-links about-social-links" aria-label="Social links">
         {site.social.map(link => <li><a class="text-link" href={link.url} rel="me">{link.label}</a></li>)}
       </ul>
     </div>
     <img class="headshot" src="/torin-wiebelt.jpg" alt="Torin Wiebelt" width="807" height="807" fetchpriority="high" />
+  </section>
+
+  <section class="section" aria-labelledby="experience-title">
+    <div class="section-heading">
+      <h2 id="experience-title">Professional Experience</h2>
+    </div>
+    <article class="experience-entry">
+      <!-- Cover art source: https://www.halopedia.org/File:MC_Bedrock_Cover_Art.jpg -->
+      <img
+        class="experience-cover"
+        src="/minecraft-bedrock-cover.jpg"
+        alt="Minecraft Bedrock Edition box art"
+        width="720"
+        height="1080"
+        loading="lazy"
+        decoding="async"
+      />
+      <div class="experience-copy">
+        <h3>Minecraft Bedrock Edition</h3>
+        <p>Worked as a rendering engineer on Minecraft Bedrock Edition, contributing to the Vibrant Visuals initiative.</p>
+        <a class="text-link" href="https://www.minecraft.net/en-us/credits#:~:text=Torin%20Wiebelt">View my Minecraft credit</a>
+      </div>
+    </article>
+    <article class="experience-entry">
+      <div class="experience-cover experience-cover--placeholder" role="img" aria-label="Question mark placeholder cover for the canceled project">?</div>
+      <div class="experience-copy">
+        <h3>Canceled Unreal Engine 5 Project</h3>
+        <p>Worked on a canceled multiplayer co-op title in Unreal Engine 5, primarily fixing bugs and developing tools for artists.</p>
+      </div>
+    </article>
+    <article class="experience-entry">
+      <div class="experience-cover experience-cover--placeholder" role="img" aria-label="Question mark placeholder cover for the in-development Unreal Engine 4 title">?</div>
+      <div class="experience-copy">
+        <h3>Unreal Engine 4 Title in Development</h3>
+        <p>Worked on a narrative-driven title in Unreal Engine 4. Contributions included tool development, rendering features, procedural generation systems, audio and sound propagation implementation, and bug fixes.</p>
+      </div>
+    </article>
+    <article class="experience-entry">
+      <!-- Cover art source: https://store.steampowered.com/app/426310/Perception/ -->
+      <img
+        class="experience-cover"
+        src="/perception-cover.jpg"
+        alt="Perception cover art"
+        width="600"
+        height="900"
+        loading="lazy"
+        decoding="async"
+      />
+      <div class="experience-copy">
+        <h3>Perception</h3>
+        <p>Provided post-launch support for Perception, including general bug-fix patches across all platforms and platform-specific patches for Xbox One and Nintendo Switch.</p>
+      </div>
+    </article>
+    <article class="experience-entry">
+      <div class="experience-cover experience-cover--placeholder" role="img" aria-label="Question mark placeholder cover for the shipped Unreal Engine 4 title">?</div>
+      <div class="experience-copy">
+        <h3>Shipped Unreal Engine 4 Title</h3>
+        <p>Provided post-launch support for a shipped Unreal Engine 4 title, focusing on bug fixes.</p>
+      </div>
+    </article>
   </section>
 
   {projects.length > 0 && <section class="section" aria-labelledby="projects-title">
