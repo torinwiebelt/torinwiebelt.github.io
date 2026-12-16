@@ -55,4 +55,4 @@ Published posts appear newest first. `pubDate` controls the displayed date and o
 
 The workflow in `.github/workflows/deploy.yml` builds and deploys pushes to `main`. It can also be run manually from GitHub Actions. The repository's Pages source must be set to **GitHub Actions**.
 
-Production URL: <https://torinwiebelt.github.io/>.
+Production URL: <https://torinwiebelt.com/>.
