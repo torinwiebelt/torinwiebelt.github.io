@@ -10,8 +10,9 @@ import { projects, site } from '../data/site';
       <h1 id="intro-title">Torin Wiebelt</h1>
       <p class="lede">Senior software engineer.<br />9+ years in the industry.</p>
       <p class="hero-description">My focus is C++, rendering, and engine development. This is where I share my projects and technical notes.</p>
-      <ul class="social-links about-social-links" aria-label="Social links">
+      <ul class="social-links about-social-links" aria-label="Profile links">
         {site.social.map(link => <li><a class="text-link" href={link.url} rel="me">{link.label}</a></li>)}
+        <li><a class="text-link" href="/Torin_Wiebelt_Resume.pdf">Resume (PDF)</a></li>
       </ul>
     </div>
     <img class="headshot" src="/torin-wiebelt.jpg" alt="Torin Wiebelt" width="807" height="807" fetchpriority="high" />
